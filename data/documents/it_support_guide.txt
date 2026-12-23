@@ -1,0 +1,68 @@
+
+NEXORA TECHNOLOGIES
+IT SERVICE DESK AND INCIDENT MANAGEMENT GUIDE
+
+Document ID: NX-IT-003
+Version: 1.0
+Classification: Synthetic demonstration data
+
+1. SERVICE DESK OVERVIEW
+
+The Nexora IT service desk provides technical support
+for corporate hardware, software, network connectivity,
+enterprise applications and account access.
+
+Standard support hours are Monday to Friday,
+8:00 AM to 8:00 PM local time.
+
+2. INCIDENT PRIORITY LEVELS
+
+P1 - Critical:
+Complete business-critical service outage.
+Initial response target: 15 minutes.
+
+P2 - High:
+Major service disruption affecting multiple employees.
+Initial response target: 1 hour.
+
+P3 - Medium:
+Individual employee unable to perform a normal work activity.
+Initial response target: 4 business hours.
+
+P4 - Low:
+General requests, minor issues and informational queries.
+Initial response target: 1 business day.
+
+3. TICKET LIFECYCLE
+
+New
+In Progress
+Resolved
+Closed
+Reopened
+
+Every incident must have a unique ticket identifier,
+description, category, priority and assigned support team.
+
+4. SUPPORT CATEGORIES
+
+Network Services handles VPN and connectivity incidents.
+
+Identity and Access Management handles account lockouts,
+password resets and authentication problems.
+
+End User Computing handles laptop, desktop and
+peripheral hardware issues.
+
+Application Support handles enterprise software issues.
+
+5. ESCALATION
+
+Critical incidents must be escalated immediately
+to the incident management team.
+
+Employees should provide relevant error messages,
+device information and troubleshooting steps already attempted.
+
+Passwords, API keys and authentication codes must never
+be included in support tickets.

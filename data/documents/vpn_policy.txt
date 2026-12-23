@@ -1,0 +1,53 @@
+
+NEXORA TECHNOLOGIES
+VPN ACCESS POLICY
+
+Document ID: NX-IT-001
+Version: 1.0
+Classification: Synthetic demonstration data
+
+1. PURPOSE
+
+The corporate VPN provides authorized employees with secure
+remote access to internal enterprise applications.
+
+2. VPN ACCESS REQUIREMENTS
+
+Employees must use the approved Nexora SecureConnect VPN client.
+Multi-factor authentication is mandatory for all remote connections.
+Only company-managed devices are permitted to access the VPN.
+Personal devices require approval from the IT security team.
+
+3. VPN CONNECTION PROCEDURE
+
+Open the Nexora SecureConnect application.
+Enter the corporate username.
+Complete the multi-factor authentication process.
+Select the appropriate regional gateway.
+Confirm that the VPN connection is active before accessing
+internal applications.
+
+4. VPN TROUBLESHOOTING
+
+If the VPN connection fails, verify internet connectivity.
+Restart the VPN client and check whether an update is available.
+If authentication fails three consecutive times, stop attempting
+to connect and contact the IT service desk.
+
+VPN error NX-401 indicates an authentication failure.
+VPN error NX-503 indicates temporary gateway unavailability.
+
+5. ESCALATION PROCEDURE
+
+Employees experiencing persistent VPN issues must raise a support
+ticket under Network Services.
+
+The standard response target for VPN-related incidents is
+two business hours.
+
+6. SECURITY REQUIREMENTS
+
+Employees must never share VPN passwords or authentication codes.
+Unauthorized VPN clients are prohibited.
+Suspected unauthorized access must be reported immediately
+to the IT security team.

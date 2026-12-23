@@ -11,7 +11,6 @@ def main():
     print("Type 'exit' to close the application.\n")
 
     while True:
-
         user_input = input("You: ").strip()
 
         if user_input.lower() == "exit" or user_input.lower() == "quit":
