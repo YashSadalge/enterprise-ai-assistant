@@ -1,0 +1,58 @@
+
+[
+    {
+        "id": "Q001",
+        "query": "What is the minimum corporate password length?",
+        "expected_source": "password_policy.txt"
+    },
+    {
+        "id": "Q002",
+        "query": "I forgot my corporate login credentials. Where should I recover them?",
+        "expected_source": "password_policy.txt"
+    },
+    {
+        "id": "Q003",
+        "query": "How long does automatic account unlocking take?",
+        "expected_source": "password_policy.txt"
+    },
+    {
+        "id": "Q004",
+        "query": "What does VPN error NX-401 mean?",
+        "expected_source": "vpn_policy.txt"
+    },
+    {
+        "id": "Q005",
+        "query": "Can I connect to the corporate VPN using my personal computer?",
+        "expected_source": "vpn_policy.txt"
+    },
+    {
+        "id": "Q006",
+        "query": "What is the standard response target for VPN incidents?",
+        "expected_source": "vpn_policy.txt"
+    },
+    {
+        "id": "Q007",
+        "query": "What are the four incident priority levels?",
+        "expected_source": "it_support_guide.txt"
+    },
+    {
+        "id": "Q008",
+        "query": "What are the standard IT service desk support hours?",
+        "expected_source": "it_support_guide.txt"
+    },
+    {
+        "id": "Q009",
+        "query": "How can an employee request a replacement laptop?",
+        "expected_source": "laptop_policy.pdf"
+    },
+    {
+        "id": "Q010",
+        "query": "What IT setup should a new employee complete during onboarding?",
+        "expected_source": "employee_onboarding.docx"
+    },
+    {
+    "id": "Q011",
+    "query": "Which support team handles laptop hardware problems?",
+    "expected_source": "it_support_guide.txt"
+    }
+]

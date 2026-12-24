@@ -25,3 +25,10 @@ __pycache__/
 
 # Logs
 *.log
+
+# Generated vector database
+data/chroma_db/
+
+# Local machine learning model cache
+.cache/
+models/
